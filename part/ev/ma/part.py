@@ -1,0 +1,14 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+
+#!/usr/bin/env python
+# -*- coding:utf-8 -*-
+
+from hikyuu import *
+
+author = "fasiondog"
+version = "20240222"
+
+
+def part(n=100, market="SH"):
+    """doc"""
+    return EV_Bool(CLOSE() > MA(CLOSE(), n), market)

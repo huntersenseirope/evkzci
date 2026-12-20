@@ -1,0 +1,13 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+build
+.xmake
+*.pyd
+*.so
+__pycache__
+xmake.lua
+
+*.csv
+*_actions.txt
+.virtual_documents
+.ipynb_checkpoints
+.DS_Store
